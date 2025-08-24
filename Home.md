@@ -3,7 +3,7 @@
 ## 🎮 Getting Started
 
 ### Quick Play
-1. Visit [Play Space Rider Alpha](https://yoursite.com/space-rider-alpha)
+1. Visit [Play Space Rider Alpha](https://shivakanchi.github.io/space-rider-alpha/)
 2. Click "Start Game"
 3. Survive and destroy asteroids for points
 
